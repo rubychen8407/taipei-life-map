@@ -1,10 +1,10 @@
 {
- "built": "2026-12-07",
+ "built": "2026-12-20",
  "districts": {
   "大安區": {
    "park": 459,
    "school": 247,
-   "sport": 778,
+   "sport": 781,
    "market": 172,
    "bus": 1335,
    "mrt": 40
@@ -12,7 +12,7 @@
   "文山區": {
    "park": 309,
    "school": 177,
-   "sport": 686,
+   "sport": 687,
    "market": 121,
    "bus": 1134,
    "mrt": 20
@@ -20,29 +20,29 @@
   "信義區": {
    "park": 337,
    "school": 147,
-   "sport": 469,
+   "sport": 470,
    "market": 105,
    "bus": 851,
    "mrt": 26
   },
   "萬華區": {
-   "park": 267,
-   "school": 140,
-   "sport": 568,
-   "market": 139,
-   "bus": 1014,
+   "park": 265,
+   "school": 139,
+   "sport": 558,
+   "market": 136,
+   "bus": 1018,
    "mrt": 21
   },
   "中正區": {
    "park": 387,
    "school": 238,
-   "sport": 797,
+   "sport": 800,
    "market": 164,
    "bus": 1226,
    "mrt": 29
   },
   "南港區": {
-   "park": 289,
+   "park": 288,
    "school": 105,
    "sport": 425,
    "market": 75,
@@ -52,7 +52,7 @@
   "松山區": {
    "park": 378,
    "school": 160,
-   "sport": 583,
+   "sport": 585,
    "market": 120,
    "bus": 962,
    "mrt": 30
@@ -60,7 +60,7 @@
   "大同區": {
    "park": 197,
    "school": 110,
-   "sport": 429,
+   "sport": 431,
    "market": 77,
    "bus": 725,
    "mrt": 19
@@ -68,7 +68,7 @@
   "中山區": {
    "park": 469,
    "school": 219,
-   "sport": 850,
+   "sport": 852,
    "market": 142,
    "bus": 1398,
    "mrt": 43
@@ -86,26 +86,25 @@
    "school": 268,
    "sport": 1321,
    "market": 197,
-   "bus": 2521,
+   "bus": 2524,
    "mrt": 36
   },
   "北投區": {
-   "park": 346,
+   "park": 347,
    "school": 166,
-   "sport": 771,
+   "sport": 753,
    "market": 97,
-   "bus": 1708,
+   "bus": 1700,
    "mrt": 18
   }
  },
  "routes": 2384,
  "city": {
-  "park": 1475,
+  "park": 1478,
   "school": 710,
-  "sport": 2935,
-  "market": 553,
-  "bus": 5786,
+  "sport": 2941,
+  "market": 554,
+  "bus": 5793,
   "mrt": 101
- },
- "routes_built": "2026-12-20"
+ }
 }
