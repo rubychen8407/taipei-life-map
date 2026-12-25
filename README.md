@@ -9,6 +9,10 @@ taipei-life-map
 - 資料：GitHub Actions 每週一執行 `scripts/build_data.py`，從 OpenStreetMap 預先下載到 `data/`（`city.json` 全市設施、`routes.json` 路線）。app 開啟時只讀 `city.json`；沒有預建資料時才即時查 Overpass。
 - 步行時間以直線距離 ×1.25、每分鐘 80 公尺估算。行政區界線來自 taiwan-atlas（內政部國土測繪中心）。© OpenStreetMap 貢獻者。
 
+## 後端 API
+
+`api/`：中古屋出價建議 API（FastAPI）。匯入自己的房源表，回傳保守／合理／積極三段出價與房貸負擔，估價模型與 app 相同。說明、啟動與驗收步驟見 [api/README.md](api/README.md)。
+
 ## 測試
 
 每次修改都要先跑測試：
